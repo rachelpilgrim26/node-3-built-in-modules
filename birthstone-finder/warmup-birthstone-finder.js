@@ -21,3 +21,19 @@ const birthstones = {
   November: "Topaz or Citrine",
   December: "Tanzanite, Zircon, or Turquoise",
 };
+
+console.log(process.argv);
+
+const month = process.argv[2];
+
+if (month === undefined) {
+  console.log("Invalid month. Please enter a valid month.");
+} else {
+  const stone = birthstones[month];
+
+  if (stone === undefined) {
+    console.log("Invalid month. Please enter a valid month.");
+  } else {
+    console.log(`The birthstone for ${month} is ${stone}.`);
+  }
+}
